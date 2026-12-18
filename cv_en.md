@@ -3,15 +3,17 @@ My name is Vadim Bazhov.
 I am a 39 years old linux backend developer from Russia, currently residing in Turkey more than 10 years.
 I graduated polytech college in my home city.
 Had been working as linux system operator/administrator for about 7 years.
-For the last 8 years I work mainly as a python software developer.
+For the last 9 years I work mainly as a python software developer.
 I am responsible and reliable person currently in search of remote work.
 
 ## My stack
-- Work as python3 developer for 8+ years.
-- Create apps/microservices with FastAPI, Flask, AioHTTP, Tornado, bare asyncio and Django.
+- Work as python3 developer for 9+ years.
+- Wide AI-coding experience for services in production.
+- Particapated in AI-transformation of the development team. 100% code generation and 80% of QA flow is now done with the help of AI.
+- Create apps/microservices with Django, FastAPI, Flask, AioHTTP, Tornado, bare asyncio.
 - I was developing RESTful and Graphql APIs, solved network and system automatization tasks: 3+ years of sytem engineering in python.
 - Django, DRF, Wagtail experience ~2 years.
-- I use RabbitMQ, Redis, AWS SQS and celery for queues.
+- I use RabbitMQ, Kafka, Redis, AWS SQS and celery for queues.
 - Good at git, docker, linux, bash and system scripting/operating (5+ years of linux sysop experience).
 - Used Docker Compose and Gitlab/Azure CI for deploy, have a bit of k8s experience.
 - Avearge knowlege of OOP patterns and practices. Prefer simple modular code over rich OOP applications.
@@ -24,7 +26,24 @@ I have developed, supported and maintained numerous (micro)services as a part of
 
 ## Work experience as a software developer
 
-**Harper Invest***, Dubai (UAE, remote)
+**Emerging Travel Group**
+
+March 2026 – December 2026, Python Backend Developer
+
+- Worked within a distributed team, comprising 4 backend developers, 2 frontend developers, and 2 QA engineers—on an internal corporate service built as a modular monolith using Django, which contained a significant amount of legacy code.
+- Participated in the AI transformation of the development team, transitioning toward an "AI-first" development model.
+- Investigated and resolved system incidents in the production environment.
+- Refined the internal RAG system and restricted the scope of responses to the business domain.
+- Collaborated with product managers, analysts, and stakeholders to define the functionality of new features, ensuring timely delivery. Gained experience in managing and completing tasks even when requirements were incomplete, effectively acting as a system analyst.
+- Contributed to the creation of a new monolithic service designed to eventually replace the existing one, utilizing a well-defined architecture formalized through internal conventions.
+- Handled coding and testing; created QA checklists and executed test runs using neural networks. Achieved 100% code generation and quality control through the use of AI/neural networks.
+- Gained a deep understanding of—and contributed to—a complex corporate product (comprising approximately half a million lines of code) structured as a modular monolith.
+- Applied and mastered architectural patterns including Modular Monolith, Vertical Slice Architecture, Transactional Outbox, CQRS, Event Sourcing, and Saga (orchestration/choreography).
+- Operated strictly within a Scrum/Agile framework, executing 2-week sprints with a 100% completion rate for all committed tasks, ensuring they reached the release stage.
+- Significantly boosted personal productivity by employing parallel task planning and execution, and by automating routine work through the use of custom skills and rules for neural networks.
+- Leveraged neural networks to expand into adjacent domains—taking on full-stack tasks, configuring cluster infrastructure, conducting system analysis for features, and performing QA.
+
+**Harper Invest**, Dubai (UAE, remote)
 
 March 2023 - March 2026, Leading backend software engineer.
 
@@ -33,6 +52,7 @@ March 2023 - March 2026, Leading backend software engineer.
 - Had grinded through many data storage challenges. Got some expirience with Neo4j graph DB and partitioning in Postgres.
 - Massive SQL code writing, optimizing, working with indexes and query plans.
 - Created, developed and successfully maintained an AML platform consisting of 10+ FastAPI microservices. Code test coverage is about 70-80%.
+- Set up a message bus using Kafka in a 3-node cluster configuration. Have understanding of delivery semantics, partition rebalancing, `acks=all`, `auto.offset.reset`, and log compaction.
 - Implemented a 'fanout' message bus based on Redis Streams for fast communication between microservices. Also created my own implementation of light RPC communication class based on Redis lists (lpop/lpush) for internal calls between microservices.
 - Tried some new technologies like Neo4j as well as web3, playwright, amazon SQS/SES or, for example, SQL-driven REST APIs that are exposed by popular data providers on Internet.
 - Worked with Kubernetes as a user a lot, mostly every day.
@@ -43,7 +63,7 @@ Started using AI coding assistants (Copilot in VS Code, ChatGPT). This helps me 
 
 **Monite GMBH**, Georgia, Germany, US
 
-December 2023 - February 2023, Backend software engineer
+December 2023 - February 2024, Backend software engineer
 
 - Fixed up some bugs and flaws in the distributed platform based on microserives. Added some features as well.
 - Learned some new technologies, such as trunk-based development, AWS, poetry based virtual envs and gained some basic knowledge in fin-tech industry.
@@ -111,9 +131,11 @@ This is an educational "olympiad" platform in Russia provided by
 NTI team. They were in need of a new complex yet high performance and flexible API to be able to change it quickly on demand and connect other educational platforms to this API. So I made it with aiohttp, websockets and sqlalchemy using redis as cache and coroutines state synchronization tool. Wrote my own migration system (before I learned alembic) for (meta)data stored in Postgres. I choosed Flask-admin as a light yet powerful admin interface for the customer. WS used for promotianal quiz game to attract pupils and youth to the platform. Everything work fine even in wild agile circumstances. This platform was rerun and used for new season in fall 2019 - spring 2020.
 
 **telegram bot**, fall 2019.
+
 Unusual, yet flexible stack was choosen by teamlead: Django, DRF, Celery for this task. It wasn't easy for me at the beginning, but educational bot for corporate needs of our customer was indeed made in two weeks. In next month multibot administration and user polls were added to the system and bot dialogs strategy changed a lot. No ML or likewise was used. Dialogs are built and filled by content managers/edu methodists. So in final week I reworked django admin models to use cascade style to allow efficiently work with three structure of bot dialogs (got migration issues but fixed them by hand). See my github for aiohttp approach in making simple bots.
 
 **export.ebay.com**, 2018-2019
+
 Multilingual b2b "constructor" website
 
 My first project at Jetstyle (Yekaterinburg). I made it using, in general, Django+Wagtail+Rosetta to allow
@@ -129,7 +151,7 @@ segment, created custom CSS styles for the admin
 (Wagtail admin doesn't have RTL support yet).
 
 
-**ideco.ru**, corporate web site,2014
+**ideco.ru**, corporate web site, 2014
 
 We were in need a new corporate website in Ideco
 Sowtware where I was working by that time. It should be
@@ -153,7 +175,8 @@ Faculty of computing machines and networks.
 
 Linux networking and engineering courses, 2009.
 
-**Languages**
-English - Intermediate
-Turkish - Elementary
-Russian - Advanced
+## Languages
+
+- English - Intermediate
+- Turkish - Elementary
+- Russian - Advanced
