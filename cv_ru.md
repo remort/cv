@@ -10,6 +10,8 @@ Telegram: @redahead
 
 Github: [https://github.com/remort/](https://github.com/remort/)
 
+LinkedIn: [vadim-bazhov-python-dev](https://www.linkedin.com/in/vadim-bazhov-python-dev/)
+
 Backend-разработчик python
 
 Среднее специальное,

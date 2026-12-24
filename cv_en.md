@@ -20,6 +20,7 @@ I am responsible and reliable person currently in search of remote work.
 - Have very basic numpy expirience, a little scipy background.
 - Have basic frontend knowlege: html, css, js. Can write simple JS hooks for backends. No JS frameworks expirience. Was making websites with PHP many years ago.
 - Github: https://github.com/remort/
+- LinkedIn: https://www.linkedin.com/in/vadim-bazhov-python-dev/
 - Upper Intermediate english level (reading and speaking).
 
 I have developed, supported and maintained numerous (micro)services as a part of bigger applications as well as large, distributed systems in a whole. For the past several years I participated in several projects, bringing them innovations, introducing higher standards of software development and maintenance, increasing the overall product's code quality. I believe that software products development goes alongside with it's IT infrastructure and working routines development and always try to play on both fields. I am used to delivering my tasks at a time with the best quality I can provide, considering all aspects of working in a team.
